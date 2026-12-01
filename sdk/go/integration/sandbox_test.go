@@ -17,7 +17,7 @@ import (
 	microsandbox "github.com/superradcompany/microsandbox/sdk/go"
 )
 
-var goIntegrationImage = getenv("MICROSANDBOX_GO_INTEGRATION_IMAGE", "mirror.gcr.io/library/alpine")
+var goIntegrationImage = getenv("MICROSANDBOX_GO_INTEGRATION_IMAGE", "ghcr.io/linuxcontainers/alpine:3.20")
 
 const (
 	// The self-hosted Linux runner can occasionally boot a guest that never

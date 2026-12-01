@@ -15,7 +15,7 @@ use std::time::{Duration, Instant};
 use microsandbox::{MicrosandboxError, Sandbox};
 use test_utils::msb_test;
 
-const IMAGE: &str = "mirror.gcr.io/library/alpine";
+const IMAGE: &str = "ghcr.io/linuxcontainers/alpine:3.20";
 
 async fn cleanup(name: &str) {
     if let Ok(h) = Sandbox::get(name).await {

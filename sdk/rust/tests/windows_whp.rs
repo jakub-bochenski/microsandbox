@@ -17,7 +17,7 @@ use test_utils::msb_test;
 // Constants
 //--------------------------------------------------------------------------------------------------
 
-const IMAGE: &str = "mirror.gcr.io/library/alpine:3.22";
+const IMAGE: &str = "ghcr.io/linuxcontainers/alpine:3.20";
 
 //--------------------------------------------------------------------------------------------------
 // Functions
